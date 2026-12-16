@@ -1,6 +1,8 @@
 # Jucker-and-Raupach-2027-gif-animations
 Animations of composite evolution of atmospheric variables during hail-prone periods. Each filename has the structure `{case}_{region}_{season}.gif`, where the `case` is either `hail` for detection via hail proxy, or `radar` for detection via radar MESH.
 
+`all_regions_seasons.gif` combines all individual files into one synchronised animation.
+
 The gifs step through daily lags, starting at -4 to +4, where 0 denotes the most hail-prone day.
 
 Variables shown are:
